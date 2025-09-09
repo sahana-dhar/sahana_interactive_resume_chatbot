@@ -1,4 +1,12 @@
-
+# --- SQLite shim MUST be first (before importing chromadb) ---
+import sys
+try:
+    import pysqlite3  # provided by pysqlite3-binary
+    sys.modules["sqlite3"] = pysqlite3
+    sys.modules["sqlite3.dbapi2"] = pysqlite3.dbapi2
+except Exception:
+    # Locally, if your system sqlite3 is already >=3.35, this is fine
+    pass
 import os
 import glob
 import streamlit as st

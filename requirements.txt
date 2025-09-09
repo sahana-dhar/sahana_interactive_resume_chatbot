@@ -5,3 +5,5 @@ pypdf
 pdfplumber
 pymupdf
 python-dotenv
+pysqlite3-binary
+pip install pysqlite3-binary
