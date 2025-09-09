@@ -1,9 +1,8 @@
-streamlit
-openai
-chromadb
-pypdf
-pdfplumber
-pymupdf
-python-dotenv
-pysqlite3-binary
-pip install pysqlite3-binary
+streamlit==1.29.0
+openai==1.10.0
+chromadb==0.4.24
+pdfplumber==0.11.0
+pypdf==3.17.4
+pymupdf==1.23.26
+python-dotenv==1.0.0
+pysqlite3-binary==0.5.2.post3
